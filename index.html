@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WES Properties & Realty — land, homes, commercial property and professional property management across Nigeria.">
+  <title>WES Properties & Realty | Find Your Place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#" aria-label="WES Properties home"><span class="brand-mark">W</span><span>WES <b>PROPERTIES</b><small>& REALTY</small></span></a>
+  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="main-nav">
+    <a href="#home">Home</a><a href="#properties">Properties</a><a href="#services">Our Services</a><a href="#about">About Us</a><a href="#contact" class="nav-cta">Contact Us</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <p class="eyebrow light">REAL ESTATE • LEASING • PROPERTY MANAGEMENT</p>
+    <h1>Find a place to<br><em>belong.</em></h1>
+    <p class="hero-copy">Thoughtful property solutions for living, business and investment across Nigeria.</p>
+    <div class="hero-actions"><a class="button gold" href="#properties">Explore properties <span>↗</span></a><a class="text-link light-link" href="#contact">Speak with our team</a></div>
+  </div>
+  <div class="hero-note"><span class="note-line"></span><span>PROPERTY PARTNERSHIP, BUILT ON TRUST</span></div>
+</section>
+
+<section class="search-band" aria-label="Property search">
+  <form id="search-form" class="search-form">
+    <label>I'm looking for<select id="type-filter"><option value="all">All property types</option><option value="Land">Land</option><option value="Residential">Residential</option><option value="Commercial">Commercial</option></select></label>
+    <label>Location<input id="location-filter" type="search" placeholder="e.g. Abuja, Lagos, Ilorin"></label>
+    <label>Purpose<select id="purpose-filter"><option value="all">Sale or lease</option><option value="For Sale">For sale</option><option value="For Lease">For lease</option></select></label>
+    <button class="button navy" type="submit">Search properties <span>⌕</span></button>
+  </form>
+</section>
+
+<section class="section properties-section" id="properties">
+  <div class="section-heading">
+    <div><p class="eyebrow">CURATED OPPORTUNITIES</p><h2>Explore our properties</h2></div>
+    <p class="section-intro">Browse a selection of property opportunities. Contact our team for current availability, inspection arrangements and documentation.</p>
+  </div>
+  <div class="property-grid" id="property-grid" aria-live="polite"></div>
+  <p class="demo-note">Demonstration listings are sample entries, not verified offers. Replace them with confirmed properties before publishing.</p>
+</section>
+
+<section class="services-section" id="services">
+  <div class="section section-inner">
+    <p class="eyebrow light">WHAT WE DO</p><h2>Property decisions,<br><em>made clearer.</em></h2>
+    <div class="service-grid">
+      <article><span class="service-number">01</span><h3>Land sales & leasing</h3><p>Support with identifying land opportunities, understanding terms and arranging inspections.</p></article>
+      <article><span class="service-number">02</span><h3>Residential & commercial</h3><p>Property search support for homes, offices, retail spaces and other business premises.</p></article>
+      <article><span class="service-number">03</span><h3>Property management</h3><p>Coordinated tenant communication, maintenance follow-up and property oversight.</p></article>
+      <article><span class="service-number">04</span><h3>Investment support</h3><p>Practical information to help clients assess location, use, costs and property documentation.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="about-section section" id="about">
+  <div class="about-image" role="img" aria-label="Modern architectural property"></div>
+  <div class="about-copy"><p class="eyebrow">ABOUT WES PROPERTIES & REALTY</p><h2>Built around people.<br><em>Grounded in trust.</em></h2><p>We are building a real estate and property management service focused on clear communication, responsible property representation and dependable client support.</p><p>From land opportunities to residential and commercial spaces, our goal is to make every step easier to understand.</p><a class="button outline" href="#contact">Get in touch <span>↗</span></a></div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="section contact-inner">
+    <div><p class="eyebrow light">LET'S DISCUSS YOUR PROPERTY NEEDS</p><h2>Your next move<br><em>starts here.</em></h2><p class="contact-copy">Tell us what you are looking for. Our team will follow up with the relevant information.</p></div>
+    <div class="contact-card"><h3>Talk to WES Properties</h3><p>For property enquiries, inspections, leasing and management services:</p>
+      <a class="button gold full" id="whatsapp-link" href="https://wa.me/?text=Hello%20WES%20Properties%20%26%20Realty%2C%20I%20would%20like%20to%20make%20a%20property%20enquiry." target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
+      <p class="small-muted">Add your official WhatsApp number and business email before launch.</p>
+      <a class="email-link" href="mailto:hello@wesproperties.example">hello@wesproperties.example</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">W</span><span>WES <b>PROPERTIES</b><small>& REALTY</small></span></a><p>© <span id="year"></span> WES Properties & Realty. All rights reserved.</p><p class="footer-tag">LAND • PROPERTY • LEASING • MANAGEMENT</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
